@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn C++ the Practical Way</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">Learn C++</h1>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#download">Download</a></li>
+                    <li><a href="#lessons">Learn</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="hero-title">Learn C++ the Practical Way</h1>
+            <p class="hero-subtitle">Simple explanations. Real code. A beginner-friendly IDE.</p>
+            <p class="hero-description">
+                Whether you're an absolute beginner, a student, or a self-learner, this site teaches you 
+                C++ fundamentals with clear examples and practical exercises. No confusing jargon. No steep learning curve.
+            </p>
+            <a href="#download" class="btn btn-primary">Download the Learning IDE</a>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <div class="container">
+            <h2>Get Started with the C++ Learning IDE</h2>
+            <div class="download-card">
+                <h3>Learn C++ IDE</h3>
+                <p>
+                    A beginner-friendly IDE designed specifically for learning C++. 
+                    It simplifies setup, provides syntax highlighting, and includes built-in examples to help you start coding immediately.
+                </p>
+                <div class="platform-info">
+                    <p><strong>Supported Platforms:</strong> See GitHub repository for the latest platform support and system requirements.</p>
+                </div>
+                <a href="https://github.com/Bash-the-Kernel/Learn-C-plus-plus-IDE" target="_blank" class="btn btn-primary">
+                    Download on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learn C++ Section -->
+    <section id="lessons" class="lessons">
+        <div class="container">
+            <h2>C++ Fundamentals</h2>
+            <p class="section-intro">Learn the core building blocks of C++ programming with simple, practical examples.</p>
+
+            <!-- Lesson 1: What is C++? -->
+            <article class="lesson">
+                <h3>1. What is C++?</h3>
+                <p>
+                    C++ is a powerful programming language that lets you create fast, efficient programs. 
+                    It's used to build everything from video games to operating systems. The great news? 
+                    Learning the basics is simpler than you might think. C++ gives you control over your computer's memory, 
+                    making it perfect for understanding how programs actually work.
+                </p>
+            </article>
+
+            <!-- Lesson 2: Your First Program (Hello World) -->
+            <article class="lesson">
+                <h3>2. Your First Program (Hello World)</h3>
+                <p>
+                    Every programmer starts here. This simple program prints text to the screen. 
+                    It teaches you the basic structure of a C++ program: the #include statement (which tells the compiler what tools to use), 
+                    the main() function (where your program starts), and how to output text.
+                </p>
+                <div class="code-block">
+                    <button class="copy-btn" aria-label="Copy code">Copy</button>
+                    <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello, World!" &lt;&lt; endl;
+    return 0;
+}</code></pre>
+                </div>
+                <p><strong>What it does:</strong> Prints "Hello, World!" to your screen and exits.</p>
+            </article>
+
+            <!-- Lesson 3: Variables and Types -->
+            <article class="lesson">
+                <h3>3. Variables and Types</h3>
+                <p>
+                    Variables are containers that hold data. Every variable has a type that tells C++ what kind of data it stores. 
+                    The most common types are: <code class="inline-code">int</code> (whole numbers), 
+                    <code class="inline-code">double</code> (decimal numbers), and <code class="inline-code">string</code> (text). 
+                    Think of variables like labeled boxes—each box can only hold a specific type of item.
+                </p>
+                <div class="code-block">
+                    <button class="copy-btn" aria-label="Copy code">Copy</button>
+                    <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    // Declare variables of different types
+    int age = 25;
+    double height = 5.9;
+    string name = "Alice";
+    
+    // Output the variables
+    cout &lt;&lt; "Name: " &lt;&lt; name &lt;&lt; endl;
+    cout &lt;&lt; "Age: " &lt;&lt; age &lt;&lt; endl;
+    cout &lt;&lt; "Height: " &lt;&lt; height &lt;&lt; endl;
+    
+    return 0;
+}</code></pre>
+                </div>
+                <p><strong>What it does:</strong> Creates variables of different types and displays them.</p>
+            </article>
+
+            <!-- Lesson 4: Input and Output -->
+            <article class="lesson">
+                <h3>4. Input and Output (cin / cout)</h3>
+                <p>
+                    <code class="inline-code">cout</code> displays information to the user (output). 
+                    <code class="inline-code">cin</code> lets users type information into your program (input). 
+                    Together, they let your program talk to the user. <code class="inline-code">&lt;&lt;</code> and 
+                    <code class="inline-code">&gt;&gt;</code> are operators that control the flow of data.
+                </p>
+                <div class="code-block">
+                    <button class="copy-btn" aria-label="Copy code">Copy</button>
+                    <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    string name;
+    
+    // Ask the user for their name
+    cout &lt;&lt; "What is your name? ";
+    cin &gt;&gt; name;
+    
+    // Greet the user
+    cout &lt;&lt; "Hello, " &lt;&lt; name &lt;&lt; "! Welcome to C++." &lt;&lt; endl;
+    
+    return 0;
+}</code></pre>
+                </div>
+                <p><strong>What it does:</strong> Asks the user for their name and prints a personalized greeting.</p>
+            </article>
+
+            <!-- Lesson 5: If Statements -->
+            <article class="lesson">
+                <h3>5. If Statements</h3>
+                <p>
+                    If statements let your program make decisions. You give C++ a condition to check. 
+                    If the condition is true, the code runs. If it's false, it skips to the next part. 
+                    Use <code class="inline-code">==</code> to compare, <code class="inline-code">&gt;</code> for "greater than", 
+                    and <code class="inline-code">&lt;</code> for "less than".
+                </p>
+                <div class="code-block">
+                    <button class="copy-btn" aria-label="Copy code">Copy</button>
+                    <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int age;
+    
+    cout &lt;&lt; "Enter your age: ";
+    cin &gt;&gt; age;
+    
+    // Check if the user is old enough to vote
+    if (age &gt;= 18) {
+        cout &lt;&lt; "You are eligible to vote!" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; "You must be 18 to vote." &lt;&lt; endl;
+    }
+    
+    return 0;
+}</code></pre>
+                </div>
+                <p><strong>What it does:</strong> Asks for your age and tells you if you can vote.</p>
+            </article>
+
+            <!-- Lesson 6: Loops -->
+            <article class="lesson">
+                <h3>6. Loops (for / while)</h3>
+                <p>
+                    Loops repeat code multiple times. A <code class="inline-code">for</code> loop repeats a set number of times 
+                    (useful when you know exactly how many times you need to repeat). A <code class="inline-code">while</code> loop 
+                    repeats as long as a condition is true (useful when you don't know the exact number in advance).
+                </p>
+                <div class="code-block">
+                    <button class="copy-btn" aria-label="Copy code">Copy</button>
+                    <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    // For loop: repeat 5 times
+    cout &lt;&lt; "For Loop (1 to 5):" &lt;&lt; endl;
+    for (int i = 1; i &lt;= 5; i++) {
+        cout &lt;&lt; i &lt;&lt; " ";
+    }
+    cout &lt;&lt; endl &lt;&lt; endl;
+    
+    // While loop: repeat while condition is true
+    cout &lt;&lt; "While Loop:" &lt;&lt; endl;
+    int count = 1;
+    while (count &lt;= 5) {
+        cout &lt;&lt; count &lt;&lt; " ";
+        count++;
+    }
+    cout &lt;&lt; endl;
+    
+    return 0;
+}</code></pre>
+                </div>
+                <p><strong>What it does:</strong> Demonstrates both for and while loops printing numbers 1 through 5.</p>
+            </article>
+
+            <div class="next-steps">
+                <h3>Ready to Practice?</h3>
+                <p>Download the Learn C++ IDE and start coding! The best way to learn is by doing.</p>
+                <a href="#download" class="btn btn-primary">Download the IDE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Learn C++</h4>
+                    <p>A beginner-friendly resource for learning C++ programming.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/Bash-the-Kernel/Learn-C-plus-plus-IDE" target="_blank">IDE Repository</a></li>
+                        <li><a href="https://github.com/Bash-the-Kernel" target="_blank">GitHub Profile</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Learn C++. Designed for beginners, by developers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
